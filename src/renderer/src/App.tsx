@@ -9,7 +9,7 @@ function App(): JSX.Element {
         Click me
       </button>
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

@@ -30,8 +30,8 @@ npm run test       # Run tests with Vitest
 
 ## Configuration
 
-| File | Description |
-|------|-------------|
+| File                      | Description                           |
+| ------------------------- | ------------------------------------- |
 | `electron.vite.config.ts` | Vite config for main/preload/renderer |
-| `electron-builder.yml` | Build & packaging settings |
-| `tailwind.config.js` | Tailwind CSS configuration |
+| `electron-builder.yml`    | Build & packaging settings            |
+| `tailwind.config.js`      | Tailwind CSS configuration            |
